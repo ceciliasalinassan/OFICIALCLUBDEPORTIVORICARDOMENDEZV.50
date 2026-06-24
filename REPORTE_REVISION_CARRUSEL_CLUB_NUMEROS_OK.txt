@@ -1,0 +1,39 @@
+Revisión final aplicada al ZIP subido.
+
+{
+  "archivo_revisado": "cd_ricardo_mendez_CARRUSEL_VISIBLE_CLUB_NUMEROS_ADMIN(1).zip",
+  "supabase_cdn_corregido": true,
+  "carrusel_superior_forzado_visible": true,
+  "carrusel_en_script_publico_cargado": true,
+  "club_en_numeros_publico": true,
+  "club_en_numeros_editable_en_admin": true,
+  "guarda_en_localstorage": true,
+  "intenta_guardar_supabase_settings": true,
+  "js_ok": {
+    "app.js": {
+      "ok": true,
+      "err": ""
+    },
+    "admin.js": {
+      "ok": true,
+      "err": ""
+    },
+    "app_force20260617v2.js": {
+      "ok": true,
+      "err": ""
+    }
+  },
+  "sin_rutas_faltantes": true,
+  "rutas_faltantes": {
+    "index.html": [],
+    "admin.html": [],
+    "admin-simple.html": []
+  },
+  "urls_corruptas": {
+    "index.html": [],
+    "admin.html": [],
+    "admin-simple.html": []
+  },
+  "menos_de_100_archivos": true,
+  "cantidad_archivos": 47
+}

@@ -1,0 +1,35 @@
+Mejora aplicada: noticias desplegables y galería por series.
+
+{
+  "noticias_con_boton_mas_desplegable": true,
+  "galeria_en_carpetas_por_serie": true,
+  "carpetas_con_logo_club": true,
+  "admin_asignar_series_galeria": true,
+  "admin_agregar_foto_video_por_serie": true,
+  "subida_storage_si_supabase_disponible": true,
+  "mantiene_movimiento_continuo_arriba": true,
+  "mantiene_elimina_carrusel_superior": true,
+  "js_ok": {
+    "app.js": {
+      "ok": true,
+      "err": ""
+    },
+    "admin.js": {
+      "ok": true,
+      "err": ""
+    },
+    "app_force20260617v2.js": {
+      "ok": true,
+      "err": ""
+    }
+  },
+  "sin_urls_corruptas": true,
+  "sin_rutas_faltantes": true,
+  "rutas_faltantes": {
+    "index.html": [],
+    "admin.html": [],
+    "admin-simple.html": []
+  },
+  "menos_de_100_archivos": true,
+  "cantidad_archivos": 53
+}

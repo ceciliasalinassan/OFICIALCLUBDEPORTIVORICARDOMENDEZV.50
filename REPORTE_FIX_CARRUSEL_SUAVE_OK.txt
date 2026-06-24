@@ -1,0 +1,37 @@
+Corrección aplicada: carrusel suave, continuo y sin reinicios.
+
+{
+  "carrusel_suave_sin_tiritar": true,
+  "no_reconstruye_si_no_cambia_lista": true,
+  "movimiento_continuo_translate3d": true,
+  "dos_sets_para_loop_continuo": true,
+  "incluido_en_script_publico_cargado": true,
+  "js_ok": {
+    "app.js": {
+      "ok": true,
+      "err": ""
+    },
+    "admin.js": {
+      "ok": true,
+      "err": ""
+    },
+    "app_force20260617v2.js": {
+      "ok": true,
+      "err": ""
+    }
+  },
+  "sin_urls_corruptas": true,
+  "urls_corruptas": {
+    "index.html": [],
+    "admin.html": [],
+    "admin-simple.html": []
+  },
+  "sin_rutas_faltantes": true,
+  "rutas_faltantes": {
+    "index.html": [],
+    "admin.html": [],
+    "admin-simple.html": []
+  },
+  "menos_de_100_archivos": true,
+  "cantidad_archivos": 48
+}

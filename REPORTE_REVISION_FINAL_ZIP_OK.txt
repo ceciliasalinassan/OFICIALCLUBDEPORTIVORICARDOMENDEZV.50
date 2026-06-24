@@ -1,0 +1,32 @@
+ZIP revisado y reforzado.
+
+{
+  "archivo_revisado": "cd_ricardo_mendez_NOTICIAS_RESULTADOS_GALERIA_OK(1).zip",
+  "antes": {
+    "noticias_patch": true,
+    "news_grid": true,
+    "resultados_compactos": true,
+    "admin_resultados_compactos": true,
+    "elimina_ultimos_resultados": true,
+    "galeria_fit": true,
+    "auspiciadores_separados": true,
+    "auspiciadores_final": true,
+    "hazte_socio_definitivo": true
+  },
+  "noticias_visibles_reforzadas": true,
+  "ultimos_resultados_eliminado": true,
+  "solo_resultados_compactos": true,
+  "resultados_compactos_editables_admin": true,
+  "galeria_ajustada": true,
+  "auspiciadores_separados_final": true,
+  "app_js_ok": true,
+  "admin_js_ok": true,
+  "sin_rutas_faltantes": true,
+  "rutas_faltantes": {
+    "index.html": [],
+    "admin.html": [],
+    "admin-simple.html": []
+  },
+  "menos_de_100_archivos": true,
+  "cantidad_archivos": 41
+}

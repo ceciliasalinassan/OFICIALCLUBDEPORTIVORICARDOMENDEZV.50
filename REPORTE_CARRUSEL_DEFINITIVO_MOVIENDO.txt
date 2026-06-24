@@ -1,0 +1,39 @@
+Corrección aplicada: carrusel nuevo independiente con animación CSS continua.
+
+{
+  "carrusel_nuevo_independiente": true,
+  "carrusel_viejo_oculto_para_evitar_conflicto": true,
+  "movimiento_css_continuo": true,
+  "track_tiene_animacion": true,
+  "no_depende_del_carrusel_anterior": true,
+  "incluido_en_script_publico_cargado": true,
+  "mantiene_club_en_numeros_admin": true,
+  "js_ok": {
+    "app.js": {
+      "ok": true,
+      "err": ""
+    },
+    "admin.js": {
+      "ok": true,
+      "err": ""
+    },
+    "app_force20260617v2.js": {
+      "ok": true,
+      "err": ""
+    }
+  },
+  "sin_urls_corruptas": true,
+  "urls_corruptas": {
+    "index.html": [],
+    "admin.html": [],
+    "admin-simple.html": []
+  },
+  "sin_rutas_faltantes": true,
+  "rutas_faltantes": {
+    "index.html": [],
+    "admin.html": [],
+    "admin-simple.html": []
+  },
+  "menos_de_100_archivos": true,
+  "cantidad_archivos": 51
+}

@@ -1,0 +1,38 @@
+Corrección aplicada: se mantiene Movimiento Continuo y se elimina solo Carrusel Superior.
+
+{
+  "mantiene_movimiento_continuo_arriba": true,
+  "elimina_solo_carrusel_superior_abajo": true,
+  "oculta_carrusel_viejo_rmSponsorsTopCarousel": true,
+  "no_oculta_movimiento_continuo": true,
+  "mantiene_auspiciadores_finales": true,
+  "mantiene_club_en_numeros_admin": true,
+  "js_ok": {
+    "app.js": {
+      "ok": true,
+      "err": ""
+    },
+    "admin.js": {
+      "ok": true,
+      "err": ""
+    },
+    "app_force20260617v2.js": {
+      "ok": true,
+      "err": ""
+    }
+  },
+  "sin_urls_corruptas": true,
+  "urls_corruptas": {
+    "index.html": [],
+    "admin.html": [],
+    "admin-simple.html": []
+  },
+  "sin_rutas_faltantes": true,
+  "rutas_faltantes": {
+    "index.html": [],
+    "admin.html": [],
+    "admin-simple.html": []
+  },
+  "menos_de_100_archivos": true,
+  "cantidad_archivos": 52
+}
